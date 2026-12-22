@@ -21,11 +21,11 @@ test("Root page", async ({ page }) => {
     waitUntil: "networkidle",
   });
 
-  await expect(page).toHaveScreenshot("root-light.png");
+  await expect(page).toHaveScreenshot("root-light.webp");
 
   await page.emulateMedia({ colorScheme: "dark" });
 
-  await expect(page).toHaveScreenshot("root-dark.png");
+  await expect(page).toHaveScreenshot("root-dark.webp");
 });
 
 test("About page", async ({ page }) => {
@@ -35,11 +35,11 @@ test("About page", async ({ page }) => {
     waitUntil: "networkidle",
   });
 
-  await expect(page).toHaveScreenshot("about-light.png");
+  await expect(page).toHaveScreenshot("about-light.webp");
 
   await page.emulateMedia({ colorScheme: "dark" });
 
-  await expect(page).toHaveScreenshot("about-dark.png");
+  await expect(page).toHaveScreenshot("about-dark.webp");
 });
 
 test("Blog/writing page", async ({ page }) => {
@@ -49,11 +49,11 @@ test("Blog/writing page", async ({ page }) => {
     waitUntil: "networkidle",
   });
 
-  await expect(page).toHaveScreenshot("blog-light.png");
+  await expect(page).toHaveScreenshot("blog-light.webp");
 
   await page.emulateMedia({ colorScheme: "dark" });
 
-  await expect(page).toHaveScreenshot("blog-dark.png");
+  await expect(page).toHaveScreenshot("blog-dark.webp");
 });
 
 test("Projects page", async ({ page }) => {
@@ -63,11 +63,11 @@ test("Projects page", async ({ page }) => {
     waitUntil: "networkidle",
   });
 
-  await expect(page).toHaveScreenshot("projects-light.png");
+  await expect(page).toHaveScreenshot("projects-light.webp");
 
   await page.emulateMedia({ colorScheme: "dark" });
 
-  await expect(page).toHaveScreenshot("projects-dark.png");
+  await expect(page).toHaveScreenshot("projects-dark.webp");
 });
 
 test("Blog comments", async ({ page }) => {
@@ -85,9 +85,9 @@ test("Blog comments", async ({ page }) => {
     window.scrollTo(0, document.body.scrollHeight);
   });
 
-  await expect(page).toHaveScreenshot("blog-comments-light.png");
+  await expect(page).toHaveScreenshot("blog-comments-light.webp");
 
   await page.emulateMedia({ colorScheme: "dark" });
 
-  await expect(page).toHaveScreenshot("blog-comments-dark.png");
+  await expect(page).toHaveScreenshot("blog-comments-dark.webp");
 });

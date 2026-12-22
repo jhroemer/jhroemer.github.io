@@ -40,8 +40,8 @@ importers:
         specifier: 1.6.0
         version: 1.6.0(eslint@9.39.2)
       lup-reporter:
-        specifier: ^0.1.0
-        version: 0.1.0(@playwright/test@1.65.0)
+        specifier: ^0.5.0
+        version: 0.5.0(@playwright/test@1.65.0)
       ts-generate-mock-data:
         specifier: 0.0.2
         version: 0.0.2(prettier@3.8.3)
@@ -1563,8 +1563,8 @@ packages:
   lru-cache@5.1.1:
     resolution: {integrity: sha512-KpNARQA3Iwv+jTA0utUVVbrh+Jlrr1Fv0e56GGzAFOXN7dk/FviaDW8LHmK52DlcH4WP2n6gI8vN1aesBFgo9w==}
 
-  lup-reporter@0.1.0:
-    resolution: {integrity: sha512-9Ze6i2mIpWT0sSrZxDbSCjEDN9MhTvWbT/t82HlaX7CXR3wxEs+0nOaYf2/Ylueml2gcNPrqxEsrP5DvbVkd7Q==}
+  lup-reporter@0.5.0:
+    resolution: {integrity: sha512-JSOKBx2fjQqEAfHAvZZVCRxsc+Y5hRDh1Up4WS8Vtq7mhFjuSf4WwiB7RcuFqM8BfVf/RNOqXEPSLks6s0XfUw==}
     engines: {node: '>=22'}
     peerDependencies:
       '@playwright/test': ^1.40
@@ -3758,7 +3758,7 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  lup-reporter@0.1.0(@playwright/test@1.65.0):
+  lup-reporter@0.5.0(@playwright/test@1.65.0):
     dependencies:
       '@playwright/test': 1.65.0
 
